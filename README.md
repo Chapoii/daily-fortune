@@ -1,0 +1,2 @@
+# daily-fortune
+Daily fortune
